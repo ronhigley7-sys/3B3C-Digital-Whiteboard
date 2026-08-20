@@ -1,0 +1,149 @@
+
+:root{
+  --navy:#071f44;
+  --navy2:#0b2e63;
+  --gold:#f0b429;
+  --gold2:#d99b11;
+  --bg:#edf2f7;
+  --card:#fff;
+  --text:#152238;
+  --muted:#66758d;
+  --green:#239447;
+  --amber:#d98a00;
+  --red:#d72b2b;
+  --border:#d7dee8;
+  --shadow:0 4px 14px rgba(0,0,0,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text)}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+.topbar{
+  height:78px;background:var(--navy);color:#fff;display:flex;align-items:center;
+  justify-content:space-between;padding:10px 20px;position:sticky;top:0;z-index:20;
+  box-shadow:0 2px 8px rgba(0,0,0,.25)
+}
+.brand{display:flex;gap:14px;align-items:center}
+.logo-mark{width:56px;height:42px;position:relative}
+.logo-mark:before,.logo-mark:after{
+  content:"";position:absolute;left:0;right:0;height:8px;border-radius:6px;transform:skewX(-25deg)
+}
+.logo-mark:before{top:8px;background:var(--gold)}
+.logo-mark:after{top:23px;background:white}
+.brand h1{font-size:20px;margin:0;letter-spacing:.5px}
+.brand small{display:block;color:#ffd872;font-weight:bold;margin-top:2px}
+.top-center{text-align:center}
+.top-center h2{margin:0;font-size:26px}
+.top-center p{margin:4px 0 0;color:#d9e4f5}
+.top-actions{display:flex;gap:12px;align-items:center}
+.time-box{font-size:14px;text-align:right}
+.time-box strong{display:block;font-size:22px}
+.btn{
+  border:0;border-radius:8px;padding:10px 14px;font-weight:700
+}
+.btn-gold{background:var(--gold);color:#1b1b1b}
+.btn-navy{background:var(--navy2);color:white}
+.btn-light{background:white;color:var(--navy);border:1px solid var(--border)}
+.btn-red{background:var(--red);color:white}
+.layout{display:grid;grid-template-columns:220px 1fr;min-height:calc(100vh - 78px)}
+.sidebar{background:var(--navy);padding:12px;color:white}
+.nav-item{
+  display:flex;align-items:center;gap:10px;padding:12px 10px;margin-bottom:6px;border-radius:8px;
+  color:white;text-decoration:none;font-weight:700
+}
+.nav-item.active,.nav-item:hover{background:var(--gold);color:#1c2430}
+.content{padding:14px}
+.grid{display:grid;gap:12px}
+.patient-grid{grid-template-columns:repeat(12,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow);overflow:hidden
+}
+.card .head{
+  background:var(--navy);color:white;padding:10px 12px;font-weight:800;letter-spacing:.3px
+}
+.card .body{padding:12px}
+.span-3{grid-column:span 3}.span-4{grid-column:span 4}.span-5{grid-column:span 5}
+.span-6{grid-column:span 6}.span-7{grid-column:span 7}.span-8{grid-column:span 8}.span-12{grid-column:span 12}
+.patient-header{
+  display:grid;grid-template-columns:2fr 1fr 1.5fr 1.5fr;gap:12px;align-items:center
+}
+.patient-name{font-size:28px;font-weight:800}
+.meta label,.field label{font-size:11px;color:var(--muted);font-weight:700;text-transform:uppercase}
+.meta div{font-size:18px;margin-top:3px}
+.callout{
+  background:#f6f9fd;border-left:5px solid var(--navy2);padding:10px 12px;border-radius:8px
+}
+.callout.danger{border-left-color:var(--red);background:#fff1f1}
+.team-row,.row{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid #eef2f7}
+.team-row:last-child,.row:last-child{border-bottom:0}
+.goal{display:flex;align-items:center;gap:8px;padding:6px 0}
+.goal input{width:18px;height:18px}
+.status{
+  display:inline-block;padding:4px 8px;border-radius:999px;color:white;font-size:12px;font-weight:800
+}
+.green{background:var(--green)} .amber{background:var(--amber)} .red{background:var(--red)} .blue{background:var(--navy2)}
+.big-number{font-size:34px;font-weight:800}
+.note{font-family:"Comic Sans MS",cursive;font-size:24px;line-height:1.4;text-align:center;padding:20px 10px}
+.footer-panels{display:grid;grid-template-columns:2fr 2fr 1fr;gap:12px;margin-top:12px}
+.rating span{font-size:30px;color:var(--gold)}
+.form-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.field input,.field select,.field textarea{
+  width:100%;padding:9px;border:1px solid var(--border);border-radius:7px;background:white
+}
+.field textarea{min-height:90px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.room-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.room-card{
+  background:white;border:2px solid var(--border);border-radius:10px;padding:12px;box-shadow:var(--shadow)
+}
+.room-card.ontrack{border-color:var(--green)}
+.room-card.attention{border-color:var(--amber)}
+.room-card.overdue{border-color:var(--red)}
+.room-top{display:flex;justify-content:space-between;align-items:center}
+.room-num{font-size:22px;font-weight:800}
+.dot{width:14px;height:14px;border-radius:50%;display:inline-block}
+.kpi-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.kpi{
+  background:white;border:1px solid var(--border);border-radius:10px;padding:12px;text-align:center;box-shadow:var(--shadow)
+}
+.kpi .value{font-size:28px;font-weight:800}
+.command-layout{display:grid;grid-template-columns:1fr 300px;gap:12px}
+.alert-list .alert{padding:8px 0;border-bottom:1px solid #eee}
+.alert-list .alert:last-child{border-bottom:0}
+.hidden{display:none!important}
+.small{font-size:12px;color:var(--muted)}
+.section-title{font-size:18px;font-weight:800;margin:12px 0}
+.badge{padding:3px 7px;background:#e9eef6;border-radius:7px;font-size:12px}
+.modal{
+  position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;z-index:50
+}
+.modal-card{background:white;width:min(900px,92vw);max-height:90vh;overflow:auto;border-radius:12px;padding:18px}
+.toast{
+  position:fixed;right:20px;bottom:20px;background:#152238;color:white;padding:12px 16px;border-radius:8px;z-index:60
+}
+@media(max-width:1100px){
+  .layout{grid-template-columns:1fr}.sidebar{display:flex;overflow-x:auto}.nav-item{min-width:160px}
+  .room-grid{grid-template-columns:repeat(3,1fr)}.kpi-grid{grid-template-columns:repeat(3,1fr)}
+  .command-layout{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+  .topbar{height:auto;align-items:flex-start;gap:8px;flex-wrap:wrap}
+  .top-center{order:3;width:100%}
+  .patient-grid{display:block}.card{margin-bottom:10px}.patient-header{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr 1fr}.room-grid{grid-template-columns:1fr 1fr}
+  .footer-panels{grid-template-columns:1fr}.kpi-grid{grid-template-columns:1fr 1fr}
+}
+
+
+/* Secure authentication layer */
+.staff-chip{display:flex;flex-direction:column;align-items:flex-end;min-width:110px;font-size:12px;line-height:1.15}.staff-chip b{font-size:13px}.staff-chip span{text-transform:uppercase;opacity:.8;font-size:10px;letter-spacing:.7px}
+.login-page{min-height:100vh;display:grid;place-items:center;background:linear-gradient(135deg,#061b3f,#0b2c5c);padding:24px}.login-card{width:min(460px,94vw);background:#fff;border-radius:16px;padding:30px;box-shadow:0 20px 60px rgba(0,0,0,.3)}.login-brand{display:flex;align-items:center;gap:14px;margin-bottom:16px}.login-brand h1{font-size:24px;color:#082a5a;margin:0}.login-brand p{margin:3px 0 0;color:#5f6b7a}.security-badge{display:inline-block;background:#eef4ff;color:#082a5a;border-left:4px solid #f5b719;padding:8px 10px;font-weight:800;font-size:12px;margin-bottom:18px}.login-card .field{margin:12px 0}.login-card input{width:100%;box-sizing:border-box}.login-button{width:100%;margin-top:8px}.login-message{min-height:22px;margin-top:14px;color:#8a1c1c;font-weight:700}.login-note{margin-top:18px;padding:12px;background:#fff7df;border-radius:8px;font-size:12px;color:#5a4610}
+
+
+/* Admin room management */
+.admin-room-card{border:2px solid var(--gold);margin-bottom:16px}
+.room-admin-add{display:flex;gap:12px;align-items:end;flex-wrap:wrap}
+.room-admin-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px}
+.room-admin-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;border:1px solid var(--border);border-radius:8px;background:#fff}
+.btn-danger-outline{border-color:#b42318;color:#b42318;background:#fff}
+.btn-danger-outline:hover{background:#fff3f2}
