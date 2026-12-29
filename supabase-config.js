@@ -12,8 +12,8 @@ IMPORTANT:
 */
 
 window.WHITEBOARD_SUPABASE = {
-  url: "https://itcjlhbdwhhniwwyjrwj.supabase.co",
-  anonKey: "sb_publishable_L5pTf-3r2RUsoHPwPpOhIg_3E3bE52r",
+  url: "https://xnsdvdfceflmagfhpycw.supabase.co",
+  anonKey: "sb_publishable_X3VPp9di5Ve-fw_uJJTUyQ_Ztzi6mds",
   unitId: "3B3C",
   sessionTimeoutMinutes: 15
 };
